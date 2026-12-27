@@ -1,0 +1,7 @@
+.lake/
+build/
+tests/svm/target/
+tests/svm/fixtures/
+.keys/
+*.keypair.json
+.DS_Store

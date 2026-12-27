@@ -1,0 +1,11 @@
+name = "pawl"
+version = "0.1.0"
+defaultTargets = ["Pawl"]
+
+[[require]]
+name = "lean-svm"
+git = "https://github.com/aeyakovenko/lean-svm"
+rev = "d35c65c8f8e25092d028c74d0abb671434965a2f"
+
+[[lean_lib]]
+name = "Pawl"
