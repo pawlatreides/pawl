@@ -1,0 +1,16 @@
+name = "pawlcolator"
+version = "0.1.0"
+defaultTargets = ["Pool", "Proofs"]
+
+# The version that is deployed on mainnet (Round 17). It brings its own lean-svm, the same one those programs were built with.
+[[require]]
+name = "percolator-lean"
+git = "https://github.com/aeyakovenko/percolator-lean.git"
+rev = "54c7ebe641d4ea6b3f3f0e343fb0c023d74c83cd"
+
+[[lean_lib]]
+name = "Pool"
+
+# The proofs. They are not part of the program.
+[[lean_lib]]
+name = "Proofs"

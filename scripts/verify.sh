@@ -6,7 +6,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
 
 echo "=== 1. Building PAWL Lean 4 modules & proofs (0 sorry) ==="
-lake build Pawl Pawl.Audit
+lake build Pawl Pawl.Audit @lean-svm/lean-svm
 
 echo "=== 2. Auditing axioms (must be strictly standard Lean axioms) ==="
 AXIOM_OUT="$(lake env lean Pawl/Audit.lean 2>&1)"

@@ -1,0 +1,10 @@
+import Pool
+import LeanSVM.Verify.TypedRecord
+set_option autoImplicit false
+namespace Pawlcolator
+svm_record_theorems Pool
+svm_record_theorems Join
+end Pawlcolator
+namespace Percolator.Incentives
+svm_record_theorems VaultReceipt
+end Percolator.Incentives

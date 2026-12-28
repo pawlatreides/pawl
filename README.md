@@ -9,6 +9,7 @@ PAWL is a small Solana program written in **Lean 4** and compiled to sBPF v3 wit
 - **Program:** `PAWL8V5e4PJCVpkpHrYaymhv7jEN6aqAUJGve1HZZn8` (frozen on mainnet, no upgrade authority)
 - **Token mint:** `6AhN5e7UFjUX1CoQoGgYVYzHfQDYaHQJBLxFzZsRYay2`
 - **All addresses:** [CONTRACTS.md](CONTRACTS.md)
+- **In development:** [Pawlcolator](pawlcolator/README.md), a perp pool whose trading fees burn PAWL. Not deployed.
 
 ## Read this first
 

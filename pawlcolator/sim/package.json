@@ -1,0 +1,25 @@
+{
+  "name": "pawlcolator-sim",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node fetch.mjs",
+    "program": "tsx program.ts && tsx later.ts",
+    "mutate": "node mutate.mjs",
+    "flow": "tsx flow.ts",
+    "ending": "tsx ending.ts",
+    "contain": "tsx contain.ts",
+    "trial": "TRIAL=1 POOL_SO=../program/build/pool-trial.so tsx trial.ts",
+    "liquidate": "tsx liquidate.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.3.11",
+    "@solana/web3.js": "^1.95.4",
+    "litesvm": "1.6.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.2",
+    "@types/node": "^20.17.10"
+  }
+}
