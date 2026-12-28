@@ -12,7 +12,7 @@ PAWL is a small Solana program written in **Lean 4** and compiled to sBPF v3 wit
 
 ## Read this first
 
-- **The vault starts empty.** It fills only from trading fees in the PAWL pool. That could take months, or never add up to much.
+- **The vault starts empty.** It fills only from trading fees in the PAWL pool. How fast it grows depends on how much people trade.
 - **Early on, burning pays far less than the sale price.** The locked liquidity doesn't back redemptions.
 - **The market price can fall**, and you could lose most of what you put in.
 - **The proofs have limits.** See [What is proven, and what isn't](#what-is-proven-and-what-isnt).
